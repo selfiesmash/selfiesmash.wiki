@@ -1,4 +1,5 @@
 PRIVACY POLICY MODEL FOR MOBILE APPLICATIONS
+
 This privacy policy governs your use of the software application Selfie Smash (“Application”) for mobile devices that was created by Au Creations Inc.. The Application is a video guessing game. 
  
 What information does the Application obtain and how is it used?
